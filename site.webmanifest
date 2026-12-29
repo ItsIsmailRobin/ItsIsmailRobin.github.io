@@ -1,0 +1,22 @@
+{
+ "name": "Ismail Robin (Revenger)",
+ "short_name": "Revenger",
+ "description": "Ismail Robin (ইসমাইল রবিন), known online as Revenger, Rev71 and RevengerxD, is an Independent Developer from Dhaka, Bangladesh. He made Hat Khoroch and NoScope Valorant Crosshairs.",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#0b090a",
+ "theme_color": "#0b090a",
+ "lang": "en",
+ "icons": [
+  {
+   "src": "apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
